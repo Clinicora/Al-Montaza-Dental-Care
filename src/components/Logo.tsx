@@ -5,7 +5,7 @@ export function Logo({ light = false, linked = true }: { light?: boolean; linked
   const { lang } = useLanguage();
   const content = (
     <span className={`logo ${light ? "logo--light" : ""}`}>
-      <img className="logo__mark" src="/images/almontaza-logo.svg" alt="" />
+      <img className="logo__mark" src="/images/logo.jpg" alt="" />
       <span className="logo__text">
         <span className="logo__name">{lang === "ar" ? "المنتزه" : "Al-Montaza"}</span>
         <span className="logo__sub">{lang === "ar" ? "لطب الأسنان" : "Dental Care"}</span>
