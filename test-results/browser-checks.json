@@ -1,0 +1,730 @@
+{
+  "generatedAt": "2026-12-13T02:04:59.382Z",
+  "baseUrl": "http://127.0.0.1:3000",
+  "total": 144,
+  "passed": 144,
+  "failed": [],
+  "consoleErrors": [],
+  "results": [
+    {
+      "name": "route / 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "route / single h1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "route / rtl arabic",
+      "pass": true,
+      "detail": "rtl/ar"
+    },
+    {
+      "name": "route / no h-overflow",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "route / meta",
+      "pass": true,
+      "detail": "عيادة إليڤن لعلاج وتجميل الأسنان | م"
+    },
+    {
+      "name": "route / dentist schema",
+      "pass": true,
+      "detail": "عيادة إليڤن لعلاج وتجميل الأسنان"
+    },
+    {
+      "name": "route / images load",
+      "pass": true,
+      "detail": "0 broken"
+    },
+    {
+      "name": "route / image alts",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "route /about 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "route /about single h1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "route /about rtl arabic",
+      "pass": true,
+      "detail": "rtl/ar"
+    },
+    {
+      "name": "route /about no h-overflow",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "route /about meta",
+      "pass": true,
+      "detail": "عن عيادة إليڤن | رعاية أسنان في ميام"
+    },
+    {
+      "name": "route /about dentist schema",
+      "pass": true,
+      "detail": "عيادة إليڤن لعلاج وتجميل الأسنان"
+    },
+    {
+      "name": "route /about images load",
+      "pass": true,
+      "detail": "0 broken"
+    },
+    {
+      "name": "route /about image alts",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "route /dentists 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "route /dentists single h1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "route /dentists rtl arabic",
+      "pass": true,
+      "detail": "rtl/ar"
+    },
+    {
+      "name": "route /dentists no h-overflow",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "route /dentists meta",
+      "pass": true,
+      "detail": "أطباؤنا | د. بيتر، د. بيشوي مكرم، د."
+    },
+    {
+      "name": "route /dentists dentist schema",
+      "pass": true,
+      "detail": "عيادة إليڤن لعلاج وتجميل الأسنان"
+    },
+    {
+      "name": "route /dentists images load",
+      "pass": true,
+      "detail": "0 broken"
+    },
+    {
+      "name": "route /dentists image alts",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "route /services 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "route /services single h1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "route /services rtl arabic",
+      "pass": true,
+      "detail": "rtl/ar"
+    },
+    {
+      "name": "route /services no h-overflow",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "route /services meta",
+      "pass": true,
+      "detail": "خدمات الأسنان | حشو، تنظيف، تيجان وت"
+    },
+    {
+      "name": "route /services dentist schema",
+      "pass": true,
+      "detail": "عيادة إليڤن لعلاج وتجميل الأسنان"
+    },
+    {
+      "name": "route /services images load",
+      "pass": true,
+      "detail": "0 broken"
+    },
+    {
+      "name": "route /services image alts",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "route /services/dental-fillings 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "route /services/dental-fillings single h1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "route /services/dental-fillings rtl arabic",
+      "pass": true,
+      "detail": "rtl/ar"
+    },
+    {
+      "name": "route /services/dental-fillings no h-overflow",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "route /services/dental-fillings meta",
+      "pass": true,
+      "detail": "حشو الأسنان | عيادة إليڤن لعلاج وتجم"
+    },
+    {
+      "name": "route /services/dental-fillings dentist schema",
+      "pass": true,
+      "detail": "عيادة إليڤن لعلاج وتجميل الأسنان"
+    },
+    {
+      "name": "route /services/dental-fillings images load",
+      "pass": true,
+      "detail": "0 broken"
+    },
+    {
+      "name": "route /services/dental-fillings image alts",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "route /services/deep-cleaning 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "route /services/deep-cleaning single h1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "route /services/deep-cleaning rtl arabic",
+      "pass": true,
+      "detail": "rtl/ar"
+    },
+    {
+      "name": "route /services/deep-cleaning no h-overflow",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "route /services/deep-cleaning meta",
+      "pass": true,
+      "detail": "التنظيف العميق | عيادة إليڤن لعلاج و"
+    },
+    {
+      "name": "route /services/deep-cleaning dentist schema",
+      "pass": true,
+      "detail": "عيادة إليڤن لعلاج وتجميل الأسنان"
+    },
+    {
+      "name": "route /services/deep-cleaning images load",
+      "pass": true,
+      "detail": "0 broken"
+    },
+    {
+      "name": "route /services/deep-cleaning image alts",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "route /services/dental-cleaning 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "route /services/dental-cleaning single h1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "route /services/dental-cleaning rtl arabic",
+      "pass": true,
+      "detail": "rtl/ar"
+    },
+    {
+      "name": "route /services/dental-cleaning no h-overflow",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "route /services/dental-cleaning meta",
+      "pass": true,
+      "detail": "تنظيف الأسنان | عيادة إليڤن لعلاج وت"
+    },
+    {
+      "name": "route /services/dental-cleaning dentist schema",
+      "pass": true,
+      "detail": "عيادة إليڤن لعلاج وتجميل الأسنان"
+    },
+    {
+      "name": "route /services/dental-cleaning images load",
+      "pass": true,
+      "detail": "0 broken"
+    },
+    {
+      "name": "route /services/dental-cleaning image alts",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "route /services/dental-crowns 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "route /services/dental-crowns single h1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "route /services/dental-crowns rtl arabic",
+      "pass": true,
+      "detail": "rtl/ar"
+    },
+    {
+      "name": "route /services/dental-crowns no h-overflow",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "route /services/dental-crowns meta",
+      "pass": true,
+      "detail": "تيجان الأسنان | عيادة إليڤن لعلاج وت"
+    },
+    {
+      "name": "route /services/dental-crowns dentist schema",
+      "pass": true,
+      "detail": "عيادة إليڤن لعلاج وتجميل الأسنان"
+    },
+    {
+      "name": "route /services/dental-crowns images load",
+      "pass": true,
+      "detail": "0 broken"
+    },
+    {
+      "name": "route /services/dental-crowns image alts",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "route /services/cosmetic-dentistry 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "route /services/cosmetic-dentistry single h1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "route /services/cosmetic-dentistry rtl arabic",
+      "pass": true,
+      "detail": "rtl/ar"
+    },
+    {
+      "name": "route /services/cosmetic-dentistry no h-overflow",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "route /services/cosmetic-dentistry meta",
+      "pass": true,
+      "detail": "تجميل الأسنان | عيادة إليڤن لعلاج وت"
+    },
+    {
+      "name": "route /services/cosmetic-dentistry dentist schema",
+      "pass": true,
+      "detail": "عيادة إليڤن لعلاج وتجميل الأسنان"
+    },
+    {
+      "name": "route /services/cosmetic-dentistry images load",
+      "pass": true,
+      "detail": "0 broken"
+    },
+    {
+      "name": "route /services/cosmetic-dentistry image alts",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "route /faq 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "route /faq single h1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "route /faq rtl arabic",
+      "pass": true,
+      "detail": "rtl/ar"
+    },
+    {
+      "name": "route /faq no h-overflow",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "route /faq meta",
+      "pass": true,
+      "detail": "الأسئلة الشائعة | عيادة إليڤن"
+    },
+    {
+      "name": "route /faq dentist schema",
+      "pass": true,
+      "detail": "عيادة إليڤن لعلاج وتجميل الأسنان"
+    },
+    {
+      "name": "route /faq images load",
+      "pass": true,
+      "detail": "0 broken"
+    },
+    {
+      "name": "route /faq image alts",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "route /contact 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "route /contact single h1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "route /contact rtl arabic",
+      "pass": true,
+      "detail": "rtl/ar"
+    },
+    {
+      "name": "route /contact no h-overflow",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "route /contact meta",
+      "pass": true,
+      "detail": "تواصل معنا | عيادة إليڤن، ميامي"
+    },
+    {
+      "name": "route /contact dentist schema",
+      "pass": true,
+      "detail": "عيادة إليڤن لعلاج وتجميل الأسنان"
+    },
+    {
+      "name": "route /contact images load",
+      "pass": true,
+      "detail": "0 broken"
+    },
+    {
+      "name": "route /contact image alts",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "route /book 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "route /book single h1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "route /book rtl arabic",
+      "pass": true,
+      "detail": "rtl/ar"
+    },
+    {
+      "name": "route /book no h-overflow",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "route /book meta",
+      "pass": true,
+      "detail": "حجز موعد | عيادة إليڤن"
+    },
+    {
+      "name": "route /book dentist schema",
+      "pass": true,
+      "detail": "عيادة إليڤن لعلاج وتجميل الأسنان"
+    },
+    {
+      "name": "route /book images load",
+      "pass": true,
+      "detail": "0 broken"
+    },
+    {
+      "name": "route /book image alts",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "route /nope 200",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "route /nope single h1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "route /nope rtl arabic",
+      "pass": true,
+      "detail": "rtl/ar"
+    },
+    {
+      "name": "route /nope no h-overflow",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "route /nope meta",
+      "pass": true,
+      "detail": "الصفحة غير موجودة | عيادة إليڤن"
+    },
+    {
+      "name": "route /nope dentist schema",
+      "pass": true,
+      "detail": "عيادة إليڤن لعلاج وتجميل الأسنان"
+    },
+    {
+      "name": "route /nope images load",
+      "pass": true,
+      "detail": "0 broken"
+    },
+    {
+      "name": "route /nope image alts",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "hero arabic",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "nav six links + cta",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "floating whatsapp",
+      "pass": true,
+      "detail": "https://wa.me/201002082718?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%"
+    },
+    {
+      "name": "home #services",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "home #doctors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "home #journey",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "home #gallery",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "home #feedback",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "home #faq-preview",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "three doctor cards",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "four journey steps",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "hero portrait loaded",
+      "pass": true,
+      "detail": "520px hero-smile-1000.webp"
+    },
+    {
+      "name": "hero caption readable inside photo",
+      "pass": true,
+      "detail": "{\"text\":\"صورة توضيحية\",\"inside\":true,\"x\":528,\"y\":737}"
+    },
+    {
+      "name": "no clipped headings/buttons",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "rtl header mirrored",
+      "pass": true,
+      "detail": "1184/110"
+    },
+    {
+      "name": "rtl hero mirrored",
+      "pass": true,
+      "detail": "733/110"
+    },
+    {
+      "name": "switch to english direction",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "switch keeps page",
+      "pass": true,
+      "detail": "http://127.0.0.1:3000/services"
+    },
+    {
+      "name": "english services h1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "english nav label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "arabic switcher uses Cairo",
+      "pass": true,
+      "detail": "Cairo, \"Segoe UI\", Tahoma, sans-serif"
+    },
+    {
+      "name": "language persists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "switch back to arabic",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "faq toggles",
+      "pass": true,
+      "detail": "true-false-true"
+    },
+    {
+      "name": "faq answer opens",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "click to call",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "map embed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "address shown",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "social links",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "form validation",
+      "pass": true,
+      "detail": "4"
+    },
+    {
+      "name": "demo notice",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "form success state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "success says unconfirmed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "whatsapp request built",
+      "pass": true,
+      "detail": "https://api.whatsapp.com/send/?phone=201002082718&text=مرحباً عيادة إليڤن، أود تجهيز طلب موعد.\nالاسم: Ahmed Test\nرقم الهاتف: 010 02082718\nالخدمة المفض"
+    },
+    {
+      "name": "mobile no overflow",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile menu opens",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile menu six links",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile menu closes on nav",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile navigates",
+      "pass": true,
+      "detail": "http://127.0.0.1:3000/dentists"
+    },
+    {
+      "name": "doctor names",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

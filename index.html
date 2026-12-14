@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#142744" />
+    <meta name="format-detection" content="telephone=yes" />
+    <title>المنتزه لطب الأسنان | زراعة الأسنان في الإسكندرية</title>
+    <meta
+      name="description"
+      content="المنتزه لطب الأسنان في الإسكندرية: زراعة الأسنان وتأهيل الفك الكامل بأحدث التكنولوجيا الرقمية مع د. محمود عطية وفريق طبي متخصص. هاتف وواتساب 010 98913141."
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem("almontaza-lang") ?? localStorage.getItem("eleven-lang");
+          if (stored !== "ar" && stored !== "en") {
+            var query = new URLSearchParams(location.search).get("lang");
+            stored = query === "en" || query === "ar" ? query : "ar";
+          }
+          document.documentElement.lang = stored;
+          document.documentElement.dir = stored === "ar" ? "rtl" : "ltr";
+        } catch (error) {
+          document.documentElement.lang = "ar";
+          document.documentElement.dir = "rtl";
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
